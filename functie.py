@@ -1,0 +1,1 @@
+"""functia noastra de test"""
